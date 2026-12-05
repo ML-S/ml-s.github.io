@@ -82,9 +82,7 @@
   .figure img { border: 1px solid #e5e5e5; border-radius: 4px; display: block; }
   .video { position: relative; aspect-ratio: 16 / 9; border: 1px solid #e5e5e5; border-radius: 4px; overflow: hidden; background: #f8f8f8; }
   .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .li-embed { display: block; width: 100%; max-width: 504px; height: 1211px; border: 1px solid #e5e5e5; border-radius: 4px; }
-  @media (max-width: 480px) { .li-embed { height: 1100px; } }
-  .li-embed--short, .li-embed.li-embed--short { height: 539px; }
+  video.clip { display: block; width: 100%; max-width: 504px; border: 1px solid #e5e5e5; border-radius: 4px; background: #000; }
   .figure .caption { font-size: 13px; color: #888; margin-top: 6px; }
   code {
     font-family: "Noto Sans Mono", Monaco, Consolas, monospace;
@@ -205,9 +203,11 @@
     </p>
 
     <div class="figure">
-      <iframe class="li-embed li-embed--short" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7272546428046966787?collapsed=1"
-              title="ReHyb demo video (LinkedIn post)" frameborder="0" allowfullscreen loading="lazy"></iframe>
-      <div class="caption">Brief demonstration of the rehabilitation system developed during my PhD, including an informative user interface for therapists and a simple Unity-based serious game.</div>
+      <video class="clip" controls preload="metadata" playsinline poster="images/rehyb-poster.jpg" aria-label="ReHyb demonstration video">
+        <source src="videos/rehyb-demo.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="videos/rehyb-demo.mp4">Download it</a> instead.
+      </video>
+      <div class="caption">Demonstration of the rehabilitation system developed during my PhD, including an informative user interface for therapists and a simple Unity-based serious game.</div>
     </div>
 
     <hr>
@@ -221,8 +221,11 @@
       chains, so that people could be warned and the spread interrupted.
     </p>
     <div class="figure">
-      <iframe class="li-embed li-embed--short" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:6651040835733377024?collapsed=1"
-              title="#BlockTheChain (LinkedIn post)" frameborder="0" allowfullscreen loading="lazy"></iframe>
+      <!-- #t=0.1 makes browsers show the first frame instead of a black box before playing -->
+      <video class="clip" controls preload="metadata" playsinline aria-label="#BlockTheChain video">
+        <source src="videos/blockthechain.mp4#t=0.1" type="video/mp4">
+        Your browser can't play this video. <a href="videos/blockthechain.mp4">Download it</a> instead.
+      </video>
     </div>
 
     <h3>Neural-network navigation for visually impaired joggers</h3>
