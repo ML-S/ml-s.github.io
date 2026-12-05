@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Martin W. Lauer-Schmaltz — Digital Twins & Embodied Interaction</title>
+<meta name="description" content="Martin W. Lauer-Schmaltz: Human Digital Twins for rehabilitation, industrial Digital Twins for Power-to-X, and camera- and sensor-based spatial prototypes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+Mono&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 50px 24px;
+    background: #fff;
+    color: #595959;
+    font: 15px/1.6 "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  h1, h2, h3, h4, strong { color: #222; font-weight: 700; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 24px; }
+  h1 a { color: #267cb9; text-decoration: none; }
+  h2 { font-size: 22px; line-height: 1.3; margin: 0 0 14px; }
+  h3 { font-size: 17px; line-height: 1.3; margin: 34px 0 6px; }
+  p { margin: 0 0 14px; }
+  a { color: #267cb9; text-decoration: none; }
+  a:hover { color: #069; text-decoration: underline; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 4px; }
+  hr { border: 0; height: 1px; background: #e5e5e5; margin: 40px 0; }
+  img { max-width: 100%; }
+
+  .wrapper { width: 860px; max-width: 100%; margin: 0 auto; }
+
+  /* Sidebar */
+  header {
+    width: 270px;
+    float: left;
+    position: fixed;
+    -webkit-font-smoothing: subpixel-antialiased;
+  }
+  .avatar {
+    display: block;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 0 28px 14px;
+    background: #f0f0f0;
+  }
+  header p { margin: 0 0 18px; }
+  .social { display: flex; flex-wrap: wrap; gap: 16px; margin: 4px 0 22px; }
+  .social a { color: #595959; font-size: 22px; line-height: 1; transition: color .15s; }
+  .social a:hover { color: #267cb9; text-decoration: none; }
+  .cv {
+    display: inline-block; font-size: 14px; color: #222;
+    border: 1px solid #ccc; border-radius: 4px; padding: 6px 14px;
+  }
+  .cv:hover { border-color: #267cb9; color: #267cb9; text-decoration: none; }
+
+  /* Content */
+  section { width: 520px; float: right; padding-bottom: 50px; }
+  .meta { font-size: 13px; color: #888; margin: 0 0 10px; }
+  .figure { margin: 10px 0 18px; }
+  .figure img { border: 1px solid #e5e5e5; border-radius: 4px; display: block; }
+  .video { position: relative; aspect-ratio: 16 / 9; border: 1px solid #e5e5e5; border-radius: 4px; overflow: hidden; background: #f8f8f8; }
+  .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .li-embed { display: block; width: 100%; max-width: 504px; height: 1211px; border: 1px solid #e5e5e5; border-radius: 4px; }
+  @media (max-width: 480px) { .li-embed { height: 1100px; } }
+  .li-embed--short, .li-embed.li-embed--short { height: 539px; }
+  .figure .caption { font-size: 13px; color: #888; margin-top: 6px; }
+  code {
+    font-family: "Noto Sans Mono", Monaco, Consolas, monospace;
+    font-size: 13px; color: #333;
+    background: #f8f8f8; border: 1px solid #e5e5e5; border-radius: 3px;
+    padding: 0 4px;
+  }
+
+  footer {
+    width: 270px; float: left; position: fixed; bottom: 50px;
+    font-size: 12px; color: #888;
+  }
+
+  @media print, screen and (max-width: 960px) {
+    .wrapper { width: auto; }
+    header, section, footer { float: none; position: static; width: auto; }
+    header { padding-right: 0; }
+    section { border-top: 1px solid #e5e5e5; padding: 30px 0 0; margin: 30px 0 20px; }
+    footer { margin-top: 20px; }
+  }
+  @media print, screen and (max-width: 480px) {
+    body { padding: 20px 16px; }
+    .avatar { width: 160px; height: 160px; margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header>
+    <h1><a href="./">Martin W. Lauer-Schmaltz</a></h1>
+
+    <!-- Put a square photo at images/profile.jpg in the repo -->
+    <img class="avatar" src="images/profile.jpg" alt="Martin W. Lauer-Schmaltz">
+
+    <p>Digital Twin researcher and entrepreneur, Copenhagen.</p>
+    <p>Human Digital Twins for rehabilitation · Industrial Digital Twins for Power-to-X · Camera- and sensor-based motion tracking.</p>
+
+    <!-- Social icons: replace each href; delete any line you don't need -->
+    <nav class="social" aria-label="Profiles">
+      <a href="mailto:lauer-schmaltz.m@web.de" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/martin-lauer-schmaltz-411b60182/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://www.researchgate.net/profile/Martin-Lauer-Schmaltz" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+      <a href="https://orcid.org/0000-0002-1893-398X" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
+      <a href="https://github.com/ML-S" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </nav>
+
+    <p><a class="cv" href="files/CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a></p>
+  </header>
+
+  <section>
+
+    <h2>About</h2>
+    <p>
+      I'm a digital transformation specialist and aspiring entrepreneur who turns emerging technologies,
+      including Digital Twins, AI, XR and robotics, into systems that improve people's lives and optimize
+      industrial processes. I hold an MSc in Mechatronics from Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)
+      in Germany and a PhD in Engineering from the Technical University of Denmark (DTU), and I have worked at
+      leading research and industry organizations including Siemens, Fraunhofer IIS and Liquid Wind.
+    </p>
+    <p>
+      My PhD combined Human Digital Twins of stroke patients with exoskeletons and XR serious games.
+      At Liquid Wind I led Digital Twin development for eMethanol production. Today I'm building ventures
+      around camera-based motion tracking for rehabilitation and sports coaching.
+    </p>
+    <p>
+      I'm most at home where hardware, software and people meet: prototyping fast, leading small teams,
+      and turning a rough idea into something people can try.
+    </p>
+    <hr>
+
+    <h2>Research &amp; Industry</h2>
+
+    <h3>Human Digital Twins for Rehabilitation with Exoskeletons — EU Horizon 2020 ReHyb</h3>
+    <p class="meta">PhD research</p>
+    <p>
+      I developed a Human Digital Twin and Serious Game-based ecosystem that models a patient's motor capabilities and adapts robot- and
+      sensor-assisted stroke rehabilitation to the individual. I led small teams of student developers, prototyped 3D-printed upper-limb exoskeletons, and built a demo serious game in Unity.
+    </p>
+    <p>
+      <strong>Publication:</strong>
+      <a href="https://ieeexplore.ieee.org/document/10770232">Human Digital Twins in Rehabilitation: A Case Study on Exoskeleton and Serious-Game-Based Stroke Rehabilitation Using the ETHICA Methodology</a>, <em>IEEE Access</em>, 2024.
+    </p>
+
+    <!-- ReHyb demo video.
+         Option A (LinkedIn): on the post, click ··· > "Embed this post", copy the src URL
+         from the code LinkedIn gives you and paste it below.
+         Option B (YouTube): upload as Unlisted, then use https://www.youtube-nocookie.com/embed/VIDEO_ID
+         Option C (own file): put the MP4 in videos/ and swap the iframe for:
+           <video controls preload="metadata" poster="images/rehyb-poster.jpg"><source src="videos/rehyb-demo.mp4" type="video/mp4"></video> -->
+    <div class="figure">
+      <iframe class="li-embed li-embed--short" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7272546428046966787?collapsed=1"
+              title="ReHyb demo video (LinkedIn post)" frameborder="0" allowfullscreen loading="lazy"></iframe>
+      <div class="caption">Brief demonstration of the rehabilitation system developed during my PhD, including an informative user interface for therapists and a simple Unity-based serious game.</div>
+    </div>
+
+    <h3>HealHand &amp; GybeSense</h3>
+    <p class="meta">Founder · Co-founder · Project lead</p>
+    <p>
+      I founded or co-founded two ongoing ventures, both based at the Technical University of Denmark (DTU).
+      HealHand builds on my HDT research and uses computer vision to support serious-game-based hand rehabilitation
+      at home between clinic visits, without expensive hardware. GybeSense is a computer-vision-based coaching system
+      for windsurfing beginners and instructors.
+    </p>
+
+    <h3>Industrial Digital Twins for Power-to-X — Liquid Wind</h3>
+    <p class="meta">Digital Twin Lead · 1.5 years</p>
+    <p>
+      I developed Digital Twins for eMethanol production. I also proposed and led work on bringing AI into
+      engineering workflows from feasibility to FEED, including LLM-assisted, DEXPI-based P&amp;ID development.
+    </p>
+
+    <hr>
+
+    <h2>Earlier Projects</h2>
+
+    <h3>#BlockTheChain — WirVsVirus Hackathon</h3>
+    <p class="meta">German national hackathon · 2020</p>
+    <p>
+      With a team of friends, I built a mobile app concept for tracking and reporting COVID-19 infection
+      chains, so that people could be warned and the spread interrupted.
+    </p>
+    <div class="figure">
+      <iframe class="li-embed li-embed--short" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:6651040835733377024?collapsed=1"
+              title="#BlockTheChain (LinkedIn post)" frameborder="0" allowfullscreen loading="lazy"></iframe>
+    </div>
+
+    <h3>Neural-network navigation for visually impaired joggers</h3>
+    <p class="meta">Bachelor's thesis · MINT Award IT 2019</p>
+    <p>
+      In my thesis, <em>"Evaluation of GPU-Based Training Options and Hyperparameter Optimization of
+      Artificial Neural Networks for the Navigation of Visually Impaired Joggers"</em>, I evaluated how to train
+      and tune neural networks that guide blind and visually impaired runners. The work received the
+      <strong>MINT Award IT 2019</strong>.
+    </p>
+
+    <hr>
+
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Modelling:</strong> Human Digital Twins, motion and biomechanics, process twins</li>
+      <li><strong>Sensing:</strong> MediaPipe and pose estimation, IMUs, camera-based tracking on mobile</li>
+      <li><strong>Hardware:</strong> mechatronics, CAD, 3D printing, soft robotics</li>
+      <li><strong>Software:</strong> Python, Three.js, LLM integration, Unity, C#</li>
+    </ul>
+
+  </section>
+
+  <footer>
+    Hosted on GitHub Pages
+  </footer>
+
+</div>
+</body>
+</html>
