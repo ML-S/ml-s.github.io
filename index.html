@@ -3,8 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Martin W. Lauer-Schmaltz — Digital Twins & Embodied Interaction</title>
-<meta name="description" content="Martin W. Lauer-Schmaltz: Human Digital Twins for rehabilitation, industrial Digital Twins for Power-to-X, and camera- and sensor-based spatial prototypes.">
+<title>Martin W. Lauer-Schmaltz — Digital Twins, Computer Vision &amp; XR</title>
+<meta name="description" content="Martin W. Lauer-Schmaltz: Digital Twin researcher and entrepreneur in Copenhagen. Human Digital Twins for rehabilitation, industrial Digital Twins for Power-to-X, and computer-vision and XR ventures.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<!-- Link previews (LinkedIn, Slack, email). Update the URLs if the site moves to another address. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Martin W. Lauer-Schmaltz — Digital Twins, Computer Vision &amp; XR">
+<meta property="og:description" content="Digital Twin researcher and entrepreneur in Copenhagen.">
+<meta property="og:url" content="https://ml-s.github.io/">
+<meta property="og:image" content="https://ml-s.github.io/images/profile.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+Mono&display=swap" rel="stylesheet">
@@ -19,7 +27,9 @@
     font: 15px/1.6 "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
   h1, h2, h3, h4, strong { color: #222; font-weight: 700; }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 24px; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 24px; }
+  .nowrap { white-space: nowrap; }
+  h1 .degree { color: #595959; font-weight: 400; }
   h1 a { color: #267cb9; text-decoration: none; }
   h2 { font-size: 22px; line-height: 1.3; margin: 0 0 14px; }
   h3 { font-size: 17px; line-height: 1.3; margin: 34px 0 6px; }
@@ -48,8 +58,7 @@
     margin: 0 0 28px 14px;
     background: #f0f0f0;
   }
-  header p { margin: 0 0 18px; }
-  .social { display: flex; flex-wrap: wrap; gap: 16px; margin: 4px 0 22px; }
+  header p { margin: 0 0 18px; }  .social { display: flex; flex-wrap: wrap; gap: 16px; margin: 4px 0 22px; }
   .social a { color: #595959; font-size: 22px; line-height: 1; transition: color .15s; }
   .social a:hover { color: #267cb9; text-decoration: none; }
   .cv {
@@ -98,21 +107,18 @@
 <div class="wrapper">
 
   <header>
-    <h1><a href="./">Martin W. Lauer-Schmaltz</a></h1>
+    <h1><a href="./">Martin W. <span class="nowrap">Lauer-Schmaltz<span class="degree">, PhD</span></span></a></h1>
 
-    <!-- Put a square photo at images/profile.jpg in the repo -->
     <img class="avatar" src="images/profile.jpg" alt="Martin W. Lauer-Schmaltz">
 
-    <p>Digital Twin researcher and entrepreneur, Copenhagen.</p>
+    <p><strong>Digital Twin researcher and entrepreneur, Copenhagen.</strong></p>
     <p>Human Digital Twins for rehabilitation · Industrial Digital Twins for Power-to-X · Camera- and sensor-based motion tracking.</p>
 
-    <!-- Social icons: replace each href; delete any line you don't need -->
     <nav class="social" aria-label="Profiles">
       <a href="mailto:lauer-schmaltz.m@web.de" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="https://www.linkedin.com/in/martin-lauer-schmaltz-411b60182/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
       <a href="https://www.researchgate.net/profile/Martin-Lauer-Schmaltz" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
       <a href="https://orcid.org/0000-0002-1893-398X" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
-      <a href="https://github.com/ML-S" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
     </nav>
 
     <p><a class="cv" href="files/CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a></p>
@@ -122,7 +128,7 @@
 
     <h2>About</h2>
     <p>
-      I'm a digital transformation specialist and aspiring entrepreneur who turns emerging technologies,
+      I'm a digital transformation specialist and entrepreneur who turns emerging technologies,
       including Digital Twins, AI, XR and robotics, into systems that improve people's lives and optimize
       industrial processes. I hold an MSc in Mechatronics from Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)
       in Germany and a PhD in Engineering from the Technical University of Denmark (DTU), and I have worked at
@@ -130,8 +136,8 @@
     </p>
     <p>
       My PhD combined Human Digital Twins of stroke patients with exoskeletons and XR serious games.
-      At Liquid Wind I led Digital Twin development for eMethanol production. Today I'm building ventures
-      around camera-based motion tracking for rehabilitation and sports coaching.
+      At Liquid Wind I led Digital Twin development for eMethanol production. Today I'm building two ventures
+      that use computer vision, XR and wearable sensors for rehabilitation and sports coaching.
     </p>
     <p>
       I'm most at home where hardware, software and people meet: prototyping fast, leading small teams,
@@ -139,10 +145,43 @@
     </p>
     <hr>
 
-    <h2>Research &amp; Industry</h2>
+    <h2>Recent Projects</h2>
+    <p class="meta">
+      <strong>Note:</strong> The code for these projects is hosted in private repositories for confidentiality reasons and cannot be shared publicly.
+    </p>
+
+    <h3>GybeSense — Computer-Vision Coaching for Windsurfing</h3>
+    <p class="meta">Founder &amp; project lead · DTU Skylab Startup programme · since 2026</p>
+    <p>
+      GybeSense is a coaching system for windsurfing beginners and instructors. It combines camera-based
+      tracking with wearable sensors to give feedback on technique. The team is two founders and one student
+      developer. Besides leading the project, I work on the tracking and sensing side.
+    </p>
+    <p><strong>Stack:</strong> Python, MediaPipe, YOLO, IMUs, mobile</p>
+
+    <h3>HealHand — Hand Rehabilitation with Computer Vision &amp; XR</h3>
+    <p class="meta">Co-founder &amp; project lead · DTU · since 2024</p>
+    <p>
+      HealHand builds on my Human Digital Twin research. It supports hand rehabilitation at home between clinic
+      visits through serious games, computer vision and XR, without expensive hardware.
+    </p>
+    <p>
+      I lead a team of five students and am responsible for project management, strategy, and stakeholder and
+      requirements management. I also develop parts of the system myself: serious-game prototypes built with
+      AI-assisted development, and Python pipelines for object recognition and user performance analysis using
+      MediaPipe and fine-tuned YOLO models.
+    </p>
+    <p><strong>Stack:</strong> Python, MediaPipe, YOLO, XR, mobile and web (Three.js)</p>
+
+    <h3>Industrial Digital Twins for Power-to-X — Liquid Wind</h3>
+    <p class="meta">Digital Twin Lead · 2025–2026</p>
+    <p>
+      I developed Digital Twins for eMethanol production. I also proposed and led work on bringing AI into
+      engineering workflows from feasibility to FEED, including LLM-assisted, DEXPI-based P&amp;ID development.
+    </p>
 
     <h3>Human Digital Twins for Rehabilitation with Exoskeletons — EU Horizon 2020 ReHyb</h3>
-    <p class="meta">PhD research</p>
+    <p class="meta">PhD research · DTU · 2021–2025</p>
     <p>
       I developed a Human Digital Twin and Serious Game-based ecosystem that models a patient's motor capabilities and adapts robot- and
       sensor-assisted stroke rehabilitation to the individual. I led small teams of student developers, prototyped 3D-printed upper-limb exoskeletons, and built a demo serious game in Unity.
@@ -151,34 +190,16 @@
       <strong>Publication:</strong>
       <a href="https://ieeexplore.ieee.org/document/10770232">Human Digital Twins in Rehabilitation: A Case Study on Exoskeleton and Serious-Game-Based Stroke Rehabilitation Using the ETHICA Methodology</a>, <em>IEEE Access</em>, 2024.
     </p>
+    <p>
+      My other publications are listed on my
+      <a href="https://www.researchgate.net/profile/Martin-Lauer-Schmaltz">ResearchGate profile</a>.
+    </p>
 
-    <!-- ReHyb demo video.
-         Option A (LinkedIn): on the post, click ··· > "Embed this post", copy the src URL
-         from the code LinkedIn gives you and paste it below.
-         Option B (YouTube): upload as Unlisted, then use https://www.youtube-nocookie.com/embed/VIDEO_ID
-         Option C (own file): put the MP4 in videos/ and swap the iframe for:
-           <video controls preload="metadata" poster="images/rehyb-poster.jpg"><source src="videos/rehyb-demo.mp4" type="video/mp4"></video> -->
     <div class="figure">
       <iframe class="li-embed li-embed--short" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7272546428046966787?collapsed=1"
               title="ReHyb demo video (LinkedIn post)" frameborder="0" allowfullscreen loading="lazy"></iframe>
       <div class="caption">Brief demonstration of the rehabilitation system developed during my PhD, including an informative user interface for therapists and a simple Unity-based serious game.</div>
     </div>
-
-    <h3>HealHand &amp; GybeSense</h3>
-    <p class="meta">Founder · Co-founder · Project lead</p>
-    <p>
-      I founded or co-founded two ongoing ventures, both based at the Technical University of Denmark (DTU).
-      HealHand builds on my HDT research and uses computer vision to support serious-game-based hand rehabilitation
-      at home between clinic visits, without expensive hardware. GybeSense is a computer-vision-based coaching system
-      for windsurfing beginners and instructors.
-    </p>
-
-    <h3>Industrial Digital Twins for Power-to-X — Liquid Wind</h3>
-    <p class="meta">Digital Twin Lead · 1.5 years</p>
-    <p>
-      I developed Digital Twins for eMethanol production. I also proposed and led work on bringing AI into
-      engineering workflows from feasibility to FEED, including LLM-assisted, DEXPI-based P&amp;ID development.
-    </p>
 
     <hr>
 
@@ -196,12 +217,12 @@
     </div>
 
     <h3>Neural-network navigation for visually impaired joggers</h3>
-    <p class="meta">Bachelor's thesis · MINT Award IT 2019</p>
+    <p class="meta">Bachelor's thesis · Special prize, MINT Award IT 2019</p>
     <p>
       In my thesis, <em>"Evaluation of GPU-Based Training Options and Hyperparameter Optimization of
       Artificial Neural Networks for the Navigation of Visually Impaired Joggers"</em>, I evaluated how to train
-      and tune neural networks that guide blind and visually impaired runners. The work received the
-      <strong>MINT Award IT 2019</strong>.
+      and tune neural networks that guide blind and visually impaired runners. The work received a
+      <strong>special prize at the MINT Award IT 2019</strong> (by audimax and ZF Friedrichshafen AG).
     </p>
 
     <hr>
@@ -209,15 +230,17 @@
     <h2>Skills</h2>
     <ul>
       <li><strong>Modelling:</strong> Human Digital Twins, motion and biomechanics, process twins</li>
-      <li><strong>Sensing:</strong> MediaPipe and pose estimation, IMUs, camera-based tracking on mobile</li>
+      <li><strong>Sensing:</strong> MediaPipe and pose estimation, IMUs, camera-based tracking on mobile devices</li>
       <li><strong>Hardware:</strong> mechatronics, CAD, 3D printing, soft robotics</li>
-      <li><strong>Software:</strong> Python, Three.js, LLM integration, Unity, C#</li>
+      <li><strong>Software:</strong> Python, C#, Java, C++, Three.js, LLM integration, Unity, ROS, COMOS (plant engineering)</li>
+      <li><strong>Machine Learning:</strong> Keras, TensorFlow, PyTorch</li>
+      <li><strong>Languages:</strong> German (native), English (fluent), Danish (B1), Italian (A1)</li>
     </ul>
 
   </section>
 
   <footer>
-    Hosted on GitHub Pages
+    &copy; 2026 Martin W. Lauer-Schmaltz
   </footer>
 
 </div>
