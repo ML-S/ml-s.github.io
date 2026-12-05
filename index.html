@@ -58,9 +58,17 @@
     margin: 0 0 28px 14px;
     background: #f0f0f0;
   }
-  header p { margin: 0 0 18px; }  .social { display: flex; flex-wrap: wrap; gap: 16px; margin: 4px 0 22px; }
-  .social a { color: #595959; font-size: 22px; line-height: 1; transition: color .15s; }
-  .social a:hover { color: #267cb9; text-decoration: none; }
+  header p { margin: 0 0 18px; }
+  /* Icons and CV button are centred under the photo (photo: 200px wide + 14px left margin) */
+  .social, .cv-row { width: 228px; }
+  .social { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin: 4px 0 22px; }
+  .social a { font-size: 24px; line-height: 1; transition: opacity .15s; }
+  .social a:hover { opacity: .7; text-decoration: none; }
+  .social .email { color: #d44638; }
+  .social .linkedin { color: #0a66c2; }
+  .social .researchgate { color: #00ccbb; }
+  .social .orcid { color: #a6ce39; }
+  .cv-row { text-align: center; }
   .cv {
     display: inline-block; font-size: 14px; color: #222;
     border: 1px solid #ccc; border-radius: 4px; padding: 6px 14px;
@@ -100,6 +108,7 @@
   @media print, screen and (max-width: 480px) {
     body { padding: 20px 16px; }
     .avatar { width: 160px; height: 160px; margin-left: 0; }
+    .social, .cv-row { width: 160px; }
   }
 </style>
 </head>
@@ -115,13 +124,13 @@
     <p>Human Digital Twins for rehabilitation · Industrial Digital Twins for Power-to-X · Camera- and sensor-based motion tracking.</p>
 
     <nav class="social" aria-label="Profiles">
-      <a href="mailto:lauer-schmaltz.m@web.de" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      <a href="https://www.linkedin.com/in/martin-lauer-schmaltz-411b60182/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-      <a href="https://www.researchgate.net/profile/Martin-Lauer-Schmaltz" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
-      <a href="https://orcid.org/0000-0002-1893-398X" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
+      <a class="email" href="mailto:lauer-schmaltz.m@web.de" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a class="linkedin" href="https://www.linkedin.com/in/martin-lauer-schmaltz-411b60182/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a class="researchgate" href="https://www.researchgate.net/profile/Martin-Lauer-Schmaltz" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+      <a class="orcid" href="https://orcid.org/0000-0002-1893-398X" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
     </nav>
 
-    <p><a class="cv" href="files/CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a></p>
+    <p class="cv-row"><a class="cv" href="files/CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a></p>
   </header>
 
   <section>
